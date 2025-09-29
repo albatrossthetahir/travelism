@@ -1,0 +1,25 @@
+:root{
+    --poppins-font: "Lexend", sans-serif;
+    /* --SpaceGrotesk-font: "Space Grotesk", sans-serif; */
+    --SpaceGrotesk-font: 'Bw Gradual DEMO';
+}
+
+.text-poppins{font-family: var(--poppins-font);}
+.text-space{font-family: var(--SpaceGrotesk-font);}
+#circleVideo {will-change: clip-path;}
+.reveal-text span {display: inline-block;color: #aaa;transition: color 0.3s ease;}
+
+#thumbnail-slider .splide__slide {transition: all 0.3s ease;}
+#thumbnail-slider .splide__slide img {transition: all 0.3s ease;filter: grayscale(100%);}
+#thumbnail-slider .splide__slide.is-active img {filter: grayscale(0%);}
+#thumbnail-slider .splide__slide:hover img {filter: grayscale(50%);transform: scale(1.05);}
+#thumbnail-slider .splide__slide.is-active:hover img {filter: grayscale(0%);}
+#thumbnail-slider .splide__slide:focus {outline: none;}
+
+.letter-img.bottom {transform: translateY(100%);}
+
+
+
+/* @media (min-width: 1199px) and  (max-width: 1366px) {
+    #travelism{font-size: 280px;}
+} */

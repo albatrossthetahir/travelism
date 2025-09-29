@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelism</title>
+
+    <!-- ------Google Fonts------ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/css/fonts.css" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide/dist/css/splide.min.css">
+    
+    <!-- ------Tailwind CSS------ -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <!-- ------CUSTOM CSS------ -->
+    <link rel="stylesheet" href="assets/css/style.css" type="text/css" />
+</head>
+
+<body>
+    <span class="bg-[#D9D9D9]/25 w-0.5 h-full right-3 md:right-4 fixed top-0 z-50"></span>
+    <span class="bg-[#D9D9D9]/25 w-0.5 h-full left-3 md:left-4 fixed top-0 z-50"></span>
+    <!-- -------------------------SITE HEADER START------------------------- -->
+    <header class="py-2.5 px-4 xl:px-36 fixed top-0 left-0 w-full z-50 bg-white/7 backdrop-blur-sm">
+        <a href="/"><img src="assets/images/logo.png" class="block max-w-32 md:max-w-48 xl:max-w-3xs" alt="logo" /></a>
+    </header>
+    <!-- -------------------------SITE HEADER END------------------------- -->
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            <!-- -------------------------MAIN START------------------------- -->
+            <main>
+                <!-- ---------------HERO SECTION START--------------- -->
+                <section class="h-screen relative bg-[#ffe9e9] flex flex-col items-center justify-end overflow-hidden">
+                    <video id="circleVideo" autoplay muted loop playsinline class="absolute w-full h-full object-cover" style="clip-path: url(#circleClip); -webkit-clip-path: url(#circleClip);">
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+                    </video>
+  
+                    <!-- SVG clipPath definition -->
+                    <svg class="absolute w-screen h-screen">
+                        <defs>
+                            <clipPath id="circleClip">
+                                <!-- Center circle in viewport -->
+                                <circle id="circlePath" cx="50%" cy="50%" r="150" fill="url(#circleVideo)" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+
+                    <div class="absolute inset-0 top-auto w-full h-svh flex flex-row justify-center items-end pb-40 px-4 lg:pb-0">
+                        <ul class="hidden lg:inline-flex relative 2xl:flex-1 2xl:justify-center 2xl:self-stretch 2xl:items-end z-10 h-full overflow-hidden">
+                            <li class="letter-item h-full px-6 justify-between items-end inline-flex flex-row flex-nowrap">
+                                <div class="align-baseline items-end inline-flex justify-center items-end relative overflow-hidden">
+                                    <img src="assets/images/travel-images/T.svg" class="letter-img top max-w-full inline-block align-middle border-0" alt="Travel 'T' " />
+                                    <img src="assets/images/travel-images/T.svg" class="letter-img bottom max-w-full inline-block align-middle border-0 absolute top-0 left-0 right-0" alt="Travel 'T' " />
+                                </div>
+                            </li>
+                            <li class="letter-item h-full px-6 justify-between items-end inline-flex flex-row flex-nowrap">
+                                <div class="align-baseline items-end inline-flex justify-center items-end relative overflow-hidden">
+                                    <img src="assets/images/travel-images/R.svg" class="letter-img top max-w-full inline-block align-middle border-0" alt="Travel 'T' " />
+                                    <img src="assets/images/travel-images/R.svg" class="letter-img bottom max-w-full inline-block align-middle border-0 absolute top-0 left-0 right-0" alt="Travel 'T' " />
+                                </div>
+                            </li>
+                            <li class="letter-item h-full px-6 justify-between items-end inline-flex flex-row flex-nowrap">
+                                <div class="align-baseline items-end inline-flex justify-center items-end relative overflow-hidden">
+                                    <img src="assets/images/travel-images/A.svg" class="letter-img top max-w-full inline-block align-middle border-0" alt="Travel 'T' " />
+                                    <img src="assets/images/travel-images/A.svg" class="letter-img bottom max-w-full inline-block align-middle border-0 absolute top-0 left-0 right-0" alt="Travel 'T' " />
+                                </div>
+                            </li>
+                            <li class="letter-item h-full px-6 justify-between items-end inline-flex flex-row flex-nowrap">
+                                <div class="align-baseline items-end inline-flex justify-center items-end relative overflow-hidden">
+                                    <img src="assets/images/travel-images/V.svg" class="letter-img top max-w-full inline-block align-middle border-0" alt="Travel 'T' " />
+                                    <img src="assets/images/travel-images/V.svg" class="letter-img bottom max-w-full inline-block align-middle border-0 absolute top-0 left-0 right-0" alt="Travel 'T' " />
+                                </div>
+                            </li>
+                            <li class="letter-item h-full px-6 justify-between items-end inline-flex flex-row flex-nowrap">
+                                <div class="align-baseline items-end inline-flex justify-center items-end relative overflow-hidden">
+                                    <img src="assets/images/travel-images/E.svg" class="letter-img top max-w-full inline-block align-middle border-0" alt="Travel 'T' " />
+                                    <img src="assets/images/travel-images/E.svg" class="letter-img bottom max-w-full inline-block align-middle border-0 absolute top-0 left-0 right-0" alt="Travel 'T' " />
+                                </div>
+                            </li>
+                            <li class="letter-item h-full px-6 justify-between items-end inline-flex flex-row flex-nowrap">
+                                <div class="align-baseline items-end inline-flex justify-center items-end relative overflow-hidden">
+                                    <img src="assets/images/travel-images/L.svg" class="letter-img top max-w-full inline-block align-middle border-0" alt="Travel 'T' " />
+                                    <img src="assets/images/travel-images/L.svg" class="letter-img bottom max-w-full inline-block align-middle border-0 absolute top-0 left-0 right-0" alt="Travel 'T' " />
+                                </div>
+                            </li>
+                            <li class="letter-item h-full px-6 justify-between items-end inline-flex flex-row flex-nowrap">
+                                <div class="align-baseline items-end inline-flex justify-center items-end relative overflow-hidden">
+                                    <img src="assets/images/travel-images/I.svg" class="letter-img top max-w-full inline-block align-middle border-0" alt="Travel 'T' " />
+                                    <img src="assets/images/travel-images/I.svg" class="letter-img bottom max-w-full inline-block align-middle border-0 absolute top-0 left-0 right-0" alt="Travel 'T' " />
+                                </div>
+                            </li>
+                            <li class="letter-item h-full px-6 justify-between items-end inline-flex flex-row flex-nowrap">
+                                <div class="align-baseline items-end inline-flex justify-center items-end relative overflow-hidden">
+                                    <img src="assets/images/travel-images/S.svg" class="letter-img top max-w-full inline-block align-middle border-0" alt="Travel 'T' " />
+                                    <img src="assets/images/travel-images/S.svg" class="letter-img bottom max-w-full inline-block align-middle border-0 absolute top-0 left-0 right-0" alt="Travel 'T' " />
+                                </div>
+                            </li>
+                            <li class="letter-item h-full px-6 justify-between items-end inline-flex flex-row flex-nowrap">
+                                <div class="align-baseline items-end inline-flex justify-center items-end relative overflow-hidden">
+                                    <img src="assets/images/travel-images/M.svg" class="letter-img top max-w-full inline-block align-middle border-0" alt="Travel 'T' " />
+                                    <img src="assets/images/travel-images/M.svg" class="letter-img bottom max-w-full inline-block align-middle border-0 absolute top-0 left-0 right-0" alt="Travel 'T' " />
+                                </div>
+                            </li>
+                        </ul>
+                        <img src="assets/images/travelism.svg" class="max-w-full h-auto block" alt="mobile-logo" />
+                    </div>
+                </section>
+                <!-- ---------------HERO SECTION START--------------- -->
+
+                <!-- ---------------ABOUT US SECTION START--------------- -->
+                <section class="bg-white px-6 lg:px-16 2xl:px-20 py-12 sm:py-16 lg:py-20 2xl:py-24 outermost-parent">
+                    <div class="flex flex-wrap gap-8 lg:gap-10 2xl:gap-y-10 2xl:gap-x-24">
+                        <div class="w-full md:w-2/3 lg:w-72 2xl:w-[400px] flex flex-col gap-6 2xl:gap-16 pinFor-text">
+                            <span class="block font-medium text-xl leading-normal uppercase text-[#0F0F0F] text-poppins">//About us</span>
+                            <div class="overflow-hidden invisible relative reveal-img">
+                                <img src="assets/images/about-us.webp" class="max-w-full size-full block origin-left object-cover" alt="About us" />
+                            </div>
+                        </div>
+                        <div class="w-2/4 grow" id="box_wrap">
+                            <h2 class="reveal-text text-2xl sm:text-3xl md:text-4xl xl:text-[42px] 2xl:text-6xl leading-tight font-medium text-space transition-all duration-300 ease-linear">At Travelism, we specialize in hassle-free visa assistance services for individuals, families, and corporate clients. Whether you're planning a business trip, vacation, or study abroad journey, our expert team is here to guide you through every step of the visa process.</h2>
+                        </div>
+                        <div id="box_inner" class="ml-auto w-full xl:max-w-[calc(100%_-_328px)] 2xl:max-w-[calc(100%_-_496px)] grid md:grid-cols-3 gap-4 2xl:gap-8">
+                            <div class="ab-box flex flex-col">
+                                <div class="bg-black rounded-2xl 2xl:rounded-3xl flex justify-center items-center gap-3 p-4 2xl:p-5 pb-12 2xl:pb-12 before:size-2.5 before:bg-green-400 before:rounded-full before:block">
+                                    <span class="text-white font-poppins font-medium text-base lg:text-lg 2xl:text-xl">Client Satisfaction</span>
+                                </div>
+                                <div class="-mt-8 bg-white border border-solid border-[#D5D5D5] rounded-2xl 2xl:rounded-3xl flex flex-col gap-2.5 lg:gap-4 p-4 2xl:px-6 2xl:py-8">
+                                    <h3 class="text-black text-4xl 2xl:text-7xl font-medium text-space">98%</h3>
+                                    <p class="text-poppins text-black/70 text-sm lg:text-base 2xl:text-xl leading-normal font-normal">Our satisfied client after thy used our service.</p>
+                                </div>
+                            </div>
+                            <div class="ab-box flex flex-col">
+                                <div class="bg-black rounded-2xl 2xl:rounded-3xl flex justify-center items-center gap-3 p-4 2xl:p-5 pb-12 2xl:pb-12 before:size-2.5 before:bg-blue-700 before:rounded-full before:block">
+                                    <span class="text-white font-poppins font-medium text-base lg:text-lg 2xl:text-xl">Client Satisfaction</span>
+                                </div>
+                                <div class="-mt-8 bg-white border border-solid border-[#D5D5D5] rounded-2xl 2xl:rounded-3xl flex flex-col gap-2.5 lg:gap-4 p-4 2xl:px-6 2xl:py-8">
+                                    <h3 class="text-black text-4xl 2xl:text-7xl font-medium text-space">400+</h3>
+                                    <p class="text-poppins text-black/70 text-sm lg:text-base 2xl:text-xl leading-normal font-normal">Projects completed with successful outcomes</p>
+                                </div>
+                            </div>
+                            <div class="ab-box flex flex-col">
+                                <div class="bg-black rounded-2xl 2xl:rounded-3xl flex justify-center items-center gap-3 p-4 2xl:p-5 pb-12 2xl:pb-12 before:size-2.5 before:bg-orange-400 before:rounded-full before:block">
+                                    <span class="text-white font-poppins font-medium text-base lg:text-lg 2xl:text-xl">Client Satisfaction</span>
+                                </div>
+                                <div class="-mt-8 bg-white border border-solid border-[#D5D5D5] rounded-2xl 2xl:rounded-3xl flex flex-col gap-2.5 lg:gap-4 p-4 2xl:px-6 2xl:py-8">
+                                    <h3 class="text-black text-4xl 2xl:text-7xl font-medium text-space">250+</h3>
+                                    <p class="text-poppins text-black/70 text-sm lg:text-base 2xl:text-xl leading-normal font-normal">Our satisfied client after thy used our service.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ---------------ABOUT US SECTION END--------------- -->
+                <!-- ---------------OUR SERVICES SECTION START--------------- -->
+                <section id="stack_card_block" class="bg-white px-6 lg:px-16 2xl:px-20">
+                    <div class="flex flex-wrap lg:items-end mb-10 2xl:mb-20">
+                        <div class="max-w-full lg:max-w-xl 2xl:max-w-3xl w-full mb-4 lg:mb-0">
+                            <span class="block font-medium text-lg 2xl:text-xl leading-normal uppercase text-[#0F0F0F] text-poppins mb-2.5">//Our Services</span>
+                            <h3 class="font-medium text-2xl sm:text-3xl md:text-4xl lg:text-5xl 2xl:text-6xl text-space mb-2.5">Global Visa Solutions – Travel Without Worries</h3>
+                            <p class="text-sm lg:text-base 2xl:text-lg leading-normal font-normal text-poppins">At Travelism, we simplify international travel with professional visa services for individuals, families, and corporate travelers. Our team ensures your application is accurate and compliant, minimizing delays and rejections.</p>
+                        </div>
+                        <a href="#" class="block bg-black text-poppins text-center py-2.5 px-5 text-base 2xl:text-lg font-medium text-white rounded-full tracking-tight lg:ml-auto">Schedule discover</a>
+                    </div>
+                    <ul>
+                        <li class="stack-card group flex flex-wrap justify-between items-center gap-3 lg:gap-0 group bg-white hover:bg-[#F6F6F6] p-6 lg:p-8 rounded-2xl transition-all duration-300 ease-linear">
+                            <div class="lg:max-w-96 xl:max-w-[520px] 2xl:max-w-[700px] w-full">
+                                <h4 class="text-2xl lg:text-3xl text-black text-space font-medium tracking-tight mb-1.5">Visa Services</h4>
+                                <p class="text-poppins text-base font-normal leading-normal text-black/75 tracking-tight">Expert visa processing for all countries with 99% success rate. Fast, reliable, and hassle-free visa assistance.</p>
+                            </div>
+                            <div class="max-w-72 2xl:max-w-96 w-full rounded-2xl overflow-hidden">
+                                <img src="assets/images/about-us.webp" class="size-full block object-cover object-center group-hover:scale-110 transition-all duration-400 ease-linear" alt="Visa Services" />
+                            </div>
+                            <a href="#" class="hidden lg:block border border-solid border-black bg-white group-hover:bg-black p-1.5 lg:p-4 size-8 lg:size-14 rounded-full group-hover:-rotate-45 transition-all duration-300 ease-linear">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-full block text-black group-hover:text-white transition-all duration-300 ease-linear">
+                                    <path d="M13.5 4.5L21 12M21 12L13.5 19.5M21 12H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="stack-card group flex flex-wrap justify-between items-center gap-3 lg:gap-0 group bg-white hover:bg-[#F6F6F6] p-6 lg:p-8 rounded-2xl transition-all duration-300 ease-linear">
+                            <div class="lg:max-w-96 xl:max-w-[520px] 2xl:max-w-[700px] w-full">
+                                <h4 class="text-2xl lg:text-3xl text-black text-space font-medium tracking-tight mb-1.5">International Packages</h4>
+                                <p class="text-poppins text-base font-normal leading-normal text-black/75 tracking-tight">Curated international travel packages to exotic destinations worldwide with premium accommodations.</p>
+                            </div>
+                            <div class="max-w-72 2xl:max-w-96 w-full rounded-2xl overflow-hidden">
+                                <img src="assets/images/about-us.webp" class="size-full block object-cover object-center group-hover:scale-110 transition-all duration-400 ease-linear" alt="Visa Services" />
+                            </div>
+                            <a href="#" class="hidden lg:block border border-solid border-black bg-white group-hover:bg-black p-1.5 lg:p-4 size-8 lg:size-14 rounded-full group-hover:-rotate-45 transition-all duration-300 ease-linear">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-full block text-black group-hover:text-white transition-all duration-300 ease-linear">
+                                    <path d="M13.5 4.5L21 12M21 12L13.5 19.5M21 12H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="stack-card group flex flex-wrap justify-between items-center gap-3 lg:gap-0 group bg-white hover:bg-[#F6F6F6] p-6 lg:p-8 rounded-2xl transition-all duration-300 ease-linear">
+                            <div class="lg:max-w-96 xl:max-w-[520px] 2xl:max-w-[700px] w-full">
+                                <h4 class="text-2xl lg:text-3xl text-black text-space font-medium tracking-tight mb-1.5">Domestic Packages</h4>
+                                <p class="text-poppins text-base font-normal leading-normal text-black/75 tracking-tight">Explore the beauty of your homeland with our specially designed domestic travel packages.</p>
+                            </div>
+                            <div class="max-w-72 2xl:max-w-96 w-full rounded-2xl overflow-hidden">
+                                <img src="assets/images/about-us.webp" class="size-full block object-cover object-center group-hover:scale-110 transition-all duration-400 ease-linear" alt="Visa Services" />
+                            </div>
+                            <a href="#" class="hidden lg:block border border-solid border-black bg-white group-hover:bg-black p-1.5 lg:p-4 size-8 lg:size-14 rounded-full group-hover:-rotate-45 transition-all duration-300 ease-linear">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-full block text-black group-hover:text-white transition-all duration-300 ease-linear">
+                                    <path d="M13.5 4.5L21 12M21 12L13.5 19.5M21 12H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="stack-card group flex flex-wrap justify-between items-center gap-3 lg:gap-0 group bg-white hover:bg-[#F6F6F6] p-6 lg:p-8 rounded-2xl transition-all duration-300 ease-linear">
+                            <div class="lg:max-w-96 xl:max-w-[520px] 2xl:max-w-[700px] w-full">
+                                <h4 class="text-2xl lg:text-3xl text-black text-space font-medium tracking-tight mb-1.5">Flights & Hotels</h4>
+                                <p class="text-poppins text-base font-normal leading-normal text-black/75 tracking-tight">Best deals on flights and premium hotel bookings worldwide with 24/7 support.</p>
+                            </div>
+                            <div class="max-w-72 2xl:max-w-96 w-full rounded-2xl overflow-hidden">
+                                <img src="assets/images/about-us.webp" class="size-full block object-cover object-center group-hover:scale-110 transition-all duration-400 ease-linear" alt="Visa Services" />
+                            </div>
+                            <a href="#" class="hidden lg:block border border-solid border-black bg-white group-hover:bg-black p-1.5 lg:p-4 size-8 lg:size-14 rounded-full group-hover:-rotate-45 transition-all duration-300 ease-linear">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-full block text-black group-hover:text-white transition-all duration-300 ease-linear">
+                                    <path d="M13.5 4.5L21 12M21 12L13.5 19.5M21 12H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="stack-card group flex flex-wrap justify-between items-center gap-3 lg:gap-0 group bg-white hover:bg-[#F6F6F6] p-6 lg:p-8 rounded-2xl transition-all duration-300 ease-linear">
+                            <div class="lg:max-w-96 xl:max-w-[520px] 2xl:max-w-[700px] w-full">
+                                <h4 class="text-2xl lg:text-3xl text-black text-space font-medium tracking-tight mb-1.5">Travel Insurance</h4>
+                                <p class="text-poppins text-base font-normal leading-normal text-black/75 tracking-tight">Comprehensive travel insurance coverage for safe and worry-free journeys worldwide.</p>
+                            </div>
+                            <div class="max-w-72 2xl:max-w-96 w-full rounded-2xl overflow-hidden">
+                                <img src="assets/images/about-us.webp" class="size-full block object-cover object-center group-hover:scale-110 transition-all duration-400 ease-linear" alt="Visa Services" />
+                            </div>
+                            <a href="#" class="hidden lg:block border border-solid border-black bg-white group-hover:bg-black p-1.5 lg:p-4 size-8 lg:size-14 rounded-full group-hover:-rotate-45 transition-all duration-300 ease-linear">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-full block text-black group-hover:text-white transition-all duration-300 ease-linear">
+                                    <path d="M13.5 4.5L21 12M21 12L13.5 19.5M21 12H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+                <!-- ---------------OUR SERVICES SECTION END--------------- -->
+                <!-- ---------------TRAVEL PACKAGES SECTION START--------------- -->
+                <section class="bg-white px-6 lg:px-16 2xl:px-20 py-12 sm:py-16 lg:py-20 2xl:py-24">
+                    <div class="flex flex-col gap-4 lg:gap-10 2xl:gap-16">
+                        <div class="max-w-3xl w-full">
+                            <span class="block font-medium text-lg 2xl:text-xl leading-normal uppercase text-[#0F0F0F] text-poppins mb-2.5">//Travel Packages</span>
+                            <h3 class="font-medium text-2xl sm:text-3xl md:text-4xl 2xl:text-6xl text-space mb-2.5">Discover Amazing Destinations</h3>
+                            <p class="text-sm lg:text-base 2xl:text-lg leading-normal font-normal text-poppins">Explore our carefully curated travel packages designed to give you unforgettable experiences at the world's most beautiful destinations.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-10 lg:gap-16 2xl:gap-24">
+                            <div class="w-full max-w-lg 2xl:max-w-xl flex flex-col">
+                                <div class="relative overflow-hidden rounded-4xl after:pt-[56.25%] after:block after:w-full">
+                                    <img src="assets/images/travel-packages.jpg" class="max-w-full w-full h-full block absolute top-0 left" alt="Travel Packages" />
+                                </div>
+                                <div class="bg-white rounded-3xl p-5 2xl:p-6 -mt-12 2xl:-mt-16 relative z-10">
+                                    <h3 class="text-xl lg:text-2xl 2xl:text-3xl font-medium leading-normal text-space mb-4">Coastal Montenegro</h3>
+                                    <ul class="flex flex-wrap gap-2.5 mb-4">
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-2 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Coastal Towns</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-2 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Mountain Views</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-2 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Local Culture</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-2 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Outdoor Activities</li>
+                                    </ul>
+                                    <h4 class="text-lg md:text-xl mb-3 font-medium text-space">Package Includes:</h4>
+                                    <ul class="grid grid-cols-2 gap-2.5 mb-4 text-space text-base leading-tight font-normal text-black">
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Flights</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Hotels</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Breakfast</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Guided Tours</span>
+                                        </li>
+                                    </ul>
+                                    <div class="flex flex-wrap gap-2.5 2xl:gap-6">
+                                        <a href="#" class="flex flex-wrap items-center justify-center gap-3 2xl:gap-5 grow bg-black text-poppins py-2.5 px-5 text-base 2xl:text-lg font-medium text-white rounded-full tracking-tight">
+                                            Book Now
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M16.575 9.4L7.675 18.3C7.49167 18.4833 7.25833 18.575 6.975 18.575C6.69167 18.575 6.45833 18.4833 6.275 18.3C6.09167 18.1167 6 17.8833 6 17.6C6 17.3167 6.09167 17.0833 6.275 16.9L15.175 8H7.575C7.29167 8 7.05417 7.90417 6.8625 7.7125C6.67083 7.52083 6.575 7.28333 6.575 7C6.575 6.71667 6.67083 6.47917 6.8625 6.2875C7.05417 6.09583 7.29167 6 7.575 6H17.575C17.8583 6 18.0958 6.09583 18.2875 6.2875C18.4792 6.47917 18.575 6.71667 18.575 7V17C18.575 17.2833 18.4792 17.5208 18.2875 17.7125C18.0958 17.9042 17.8583 18 17.575 18C17.2917 18 17.0542 17.9042 16.8625 17.7125C16.6708 17.5208 16.575 17.2833 16.575 17V9.4Z" fill="white" />
+                                            </svg>
+                                        </a>
+                                        <a href="#" class="block w-full md:grow md:w-5/12 bg-black text-poppins text-center py-2.5 px-5 text-base 2xl:text-lg font-medium text-white rounded-full tracking-tight">Schedule discover</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-5/12 grow flex flex-col justify-between">
+                                <h2 class="lg:max-w-xl text-2xl sm:text-3xl md:text-4xl 2xl:text-6xl text-space font-medium text-black/65 capitalized mb-10 lg:mb-16 2xl:mb-24">Your Trusted Travel Companion.</h2>
+                                <div class="p-4 2xl:p-5 rounded-3xl bg-no-repeat bg-cover bg-[url('assets/images/travel-packages.jpg')]">
+                                    <div class="max-w-lg rounded-2xl bg-white p-4 2xl:p-6">
+                                        <h4 class="tex  lg:xl:t32tt-xl 2xl:te3t-3xl font-medium leading-normal text-space mb-4">Coastal Montenegro</h4>
+                                        <ul class="flex flex-wrap gap-1.5 2xl:gap-2.5 mb-4">
+                                            <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Coastal Towns</li>
+                                            <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Mountain Views</li>
+                                            <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Local Culture</li>
+                                            <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Outdoor Activities</li>
+                                        </ul>
+                                        <h4 class="text-lg md:text-xl mb-3 font-medium text-space">Package Includes:
+                                        </h4>
+                                        <ul class="grid grid-cols-2 gap-2.5 mb-4 text-space text-base leading-tight font-normal text-black">
+                                            <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                    <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                                </svg>
+                                                <span>Flights</span>
+                                            </li>
+                                            <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                    <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                                </svg>
+                                                <span>Hotels</span>
+                                            </li>
+                                            <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                    <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                                </svg>
+                                                <span>Breakfast</span>
+                                            </li>
+                                            <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                    <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                                </svg>
+                                                <span>Guided Tours</span>
+                                            </li>
+                                        </ul>
+                                        <div class="flex flex-wrap gap-2.5 2xl:gap-6">
+                                            <a href="#" class="flex flex-wrap items-center justify-center gap-3 2xl:gap-5 md:grow w-full md:w-5/12 bg-black text-poppins py-2.5 px-5 text-base 2xl:text-lg font-medium text-white rounded-full tracking-tight">
+                                                Book Now
+                                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M16.575 9.4L7.675 18.3C7.49167 18.4833 7.25833 18.575 6.975 18.575C6.69167 18.575 6.45833 18.4833 6.275 18.3C6.09167 18.1167 6 17.8833 6 17.6C6 17.3167 6.09167 17.0833 6.275 16.9L15.175 8H7.575C7.29167 8 7.05417 7.90417 6.8625 7.7125C6.67083 7.52083 6.575 7.28333 6.575 7C6.575 6.71667 6.67083 6.47917 6.8625 6.2875C7.05417 6.09583 7.29167 6 7.575 6H17.575C17.8583 6 18.0958 6.09583 18.2875 6.2875C18.4792 6.47917 18.575 6.71667 18.575 7V17C18.575 17.2833 18.4792 17.5208 18.2875 17.7125C18.0958 17.9042 17.8583 18 17.575 18C17.2917 18 17.0542 17.9042 16.8625 17.7125C16.6708 17.5208 16.575 17.2833 16.575 17V9.4Z" fill="white" />
+                                                </svg>
+                                            </a>
+                                            <a href="#" class="block md:grow w-full md:w-5/12 bg-black text-poppins text-center py-2.5 px-5 text-base 2xl:text-lg font-medium text-white rounded-full tracking-tight">Schedule discover</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4 2xl:gap-5">
+                            <div>
+                                <div class="relative overflow-hidden rounded-4xl after:pt-[70%] after:block after:w-full">
+                                    <img src="assets/images/travel-packages.jpg" class="max-w-full w-full h-full block absolute top-0 left" alt="Travel Packages" />
+                                </div>
+                                <div class="bg-white rounded-3xl p-5 2xl:p-6 -mt-12 2xl:-mt-16 relative z-10">
+                                    <h3 class="text-xl lg:text-2xl 2xl:text-3xl font-medium leading-normal text-space mb-4">Coastal Montenegro</h3>
+                                    <ul class="flex flex-wrap gap-1.5 2xl:gap-2.5 mb-4">
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Coastal Towns</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Mountain Views</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Local Culture</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Outdoor Activities</li>
+                                    </ul>
+                                    <h4 class="text-lg md:text-xl mb-3 font-medium text-space">Package Includes:</h4>
+                                    <ul class="grid grid-cols-2 gap-2.5 mb-4 text-space text-base leading-tight font-normal text-black">
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Flights</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Hotels</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Breakfast</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Guided Tours</span>
+                                        </li>
+                                    </ul>
+                                    <div class="flex flex-wrap gap-2.5 2xl:gap-6">
+                                        <a href="#" class="flex flex-wrap items-center justify-center gap-2 2xl:gap-5 2xl:grow w-full md:w-fit 2xl:w-5/12 bg-black text-poppins py-2 lg:py-2.5 px-3.5 2xl:px-5 text-base 2xl:text-lg font-medium text-white rounded-full tracking-tight">
+                                            Book Now
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M16.575 9.4L7.675 18.3C7.49167 18.4833 7.25833 18.575 6.975 18.575C6.69167 18.575 6.45833 18.4833 6.275 18.3C6.09167 18.1167 6 17.8833 6 17.6C6 17.3167 6.09167 17.0833 6.275 16.9L15.175 8H7.575C7.29167 8 7.05417 7.90417 6.8625 7.7125C6.67083 7.52083 6.575 7.28333 6.575 7C6.575 6.71667 6.67083 6.47917 6.8625 6.2875C7.05417 6.09583 7.29167 6 7.575 6H17.575C17.8583 6 18.0958 6.09583 18.2875 6.2875C18.4792 6.47917 18.575 6.71667 18.575 7V17C18.575 17.2833 18.4792 17.5208 18.2875 17.7125C18.0958 17.9042 17.8583 18 17.575 18C17.2917 18 17.0542 17.9042 16.8625 17.7125C16.6708 17.5208 16.575 17.2833 16.575 17V9.4Z" fill="white" />
+                                            </svg>
+                                        </a>
+                                        <a href="#" class="block md:grow w-full md:w-5/12 bg-black text-poppins text-center py-2.5 px-5 text-base 2xl:text-lg font-medium text-white rounded-full tracking-tight">Schedule discover</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="relative overflow-hidden rounded-4xl after:pt-[70%] after:block after:w-full">
+                                    <img src="assets/images/travel-packages.jpg" class="max-w-full w-full h-full block absolute top-0 left" alt="Travel Packages" />
+                                </div>
+                                <div class="bg-white rounded-3xl p-5 2xl:p-6 -mt-12 2xl:-mt-16 relative z-10">
+                                    <h3 class="text-xl lg:text-2xl 2xl:text-3xl font-medium leading-normal text-space mb-4">Coastal Montenegro</h3>
+                                    <ul class="flex flex-wrap gap-1.5 2xl:gap-2.5 mb-4">
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Coastal Towns</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Mountain Views</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Local Culture</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Outdoor Activities</li>
+                                    </ul>
+                                    <h4 class="text-lg md:text-xl mb-3 font-medium text-space">Package Includes:</h4>
+                                    <ul class="grid grid-cols-2 gap-2.5 mb-4 text-space text-base leading-tight font-normal text-black">
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Flights</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Hotels</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Breakfast</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Guided Tours</span>
+                                        </li>
+                                    </ul>
+                                    <div class="flex flex-wrap gap-2.5 2xl:gap-6">
+                                        <a href="#" class="flex flex-wrap items-center justify-center gap-2 2xl:gap-5 2xl:grow w-full md:w-fit 2xl:w-5/12 bg-black text-poppins py-2 lg:py-2.5 px-3.5 2xl:px-5 text-base 2xl:text-lg font-medium text-white rounded-full tracking-tight">
+                                            Book Now
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M16.575 9.4L7.675 18.3C7.49167 18.4833 7.25833 18.575 6.975 18.575C6.69167 18.575 6.45833 18.4833 6.275 18.3C6.09167 18.1167 6 17.8833 6 17.6C6 17.3167 6.09167 17.0833 6.275 16.9L15.175 8H7.575C7.29167 8 7.05417 7.90417 6.8625 7.7125C6.67083 7.52083 6.575 7.28333 6.575 7C6.575 6.71667 6.67083 6.47917 6.8625 6.2875C7.05417 6.09583 7.29167 6 7.575 6H17.575C17.8583 6 18.0958 6.09583 18.2875 6.2875C18.4792 6.47917 18.575 6.71667 18.575 7V17C18.575 17.2833 18.4792 17.5208 18.2875 17.7125C18.0958 17.9042 17.8583 18 17.575 18C17.2917 18 17.0542 17.9042 16.8625 17.7125C16.6708 17.5208 16.575 17.2833 16.575 17V9.4Z" fill="white" />
+                                            </svg>
+                                        </a>
+                                        <a href="#" class="block md:grow w-full md:w-5/12 bg-black text-poppins text-center py-2.5 px-5 text-base 2xl:text-lg font-medium text-white rounded-full tracking-tight">Schedule discover</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="relative overflow-hidden rounded-4xl after:pt-[70%] after:block after:w-full">
+                                    <img src="assets/images/travel-packages.jpg" class="max-w-full w-full h-full block absolute top-0 left" alt="Travel Packages" />
+                                </div>
+                                <div class="bg-white rounded-3xl p-5 2xl:p-6 -mt-12 2xl:-mt-16 relative z-10">
+                                    <h3 class="text-xl lg:text-2xl 2xl:text-3xl font-medium leading-normal text-space mb-4">Coastal Montenegro</h3>
+                                    <ul class="flex flex-wrap gap-1.5 2xl:gap-2.5 mb-4">
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Coastal Towns</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Mountain Views</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Local Culture</li>
+                                        <li class="text-black/75 text-sm 2xl:text-base px-3 2xl:px-5 py-1.5 2xl:py-2.5 bg-black/5 rounded-4xl w-fit">Outdoor Activities</li>
+                                    </ul>
+                                    <h4 class="text-lg md:text-xl mb-3 font-medium text-space">Package Includes:</h4>
+                                    <ul class="grid grid-cols-2 gap-2.5 mb-4 text-space text-base leading-tight font-normal text-black">
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Flights</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Hotels</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Breakfast</span>
+                                        </li>
+                                        <li class="flex flex-wrap items-center gap-2 lg:gap-4">
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-5 lg:size-6">
+                                                <path d="M12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C12.8 2 13.5792 2.09167 14.3375 2.275C15.0958 2.45833 15.825 2.725 16.525 3.075C16.775 3.20833 16.9375 3.40833 17.0125 3.675C17.0875 3.94167 17.0417 4.19167 16.875 4.425C16.7083 4.65833 16.4875 4.80833 16.2125 4.875C15.9375 4.94167 15.6667 4.90833 15.4 4.775C14.8667 4.525 14.3125 4.33333 13.7375 4.2C13.1625 4.06667 12.5833 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 14.2167 4.77917 16.1042 6.3375 17.6625C7.89583 19.2208 9.78333 20 12 20C14.2167 20 16.1042 19.2208 17.6625 17.6625C19.2208 16.1042 20 14.2167 20 12C20 11.8667 19.9958 11.7375 19.9875 11.6125C19.9792 11.4875 19.9667 11.3583 19.95 11.225C19.9167 10.9417 19.9708 10.6708 20.1125 10.4125C20.2542 10.1542 20.4667 9.98333 20.75 9.9C21.0167 9.81667 21.2667 9.84167 21.5 9.975C21.7333 10.1083 21.8667 10.3083 21.9 10.575C21.9333 10.8083 21.9583 11.0417 21.975 11.275C21.9917 11.5083 22 11.75 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22ZM10.6 13.8L19.9 4.475C20.0833 4.29167 20.3125 4.19583 20.5875 4.1875C20.8625 4.17917 21.1 4.275 21.3 4.475C21.4833 4.65833 21.575 4.89167 21.575 5.175C21.575 5.45833 21.4833 5.69167 21.3 5.875L11.3 15.9C11.1 16.1 10.8667 16.2 10.6 16.2C10.3333 16.2 10.1 16.1 9.9 15.9L7.05 13.05C6.86667 12.8667 6.775 12.6333 6.775 12.35C6.775 12.0667 6.86667 11.8333 7.05 11.65C7.23333 11.4667 7.46667 11.375 7.75 11.375C8.03333 11.375 8.26667 11.4667 8.45 11.65L10.6 13.8Z" fill="#22C55E" />
+                                            </svg>
+                                            <span>Guided Tours</span>
+                                        </li>
+                                    </ul>
+                                    <div class="flex flex-wrap gap-2.5 2xl:gap-6">
+                                        <a href="#" class="flex flex-wrap items-center justify-center gap-2 2xl:gap-5 2xl:grow w-full md:w-fit 2xl:w-5/12 bg-black text-poppins py-2 lg:py-2.5 px-3.5 2xl:px-5 text-base 2xl:text-lg font-medium text-white rounded-full tracking-tight">
+                                            Book Now
+                                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M16.575 9.4L7.675 18.3C7.49167 18.4833 7.25833 18.575 6.975 18.575C6.69167 18.575 6.45833 18.4833 6.275 18.3C6.09167 18.1167 6 17.8833 6 17.6C6 17.3167 6.09167 17.0833 6.275 16.9L15.175 8H7.575C7.29167 8 7.05417 7.90417 6.8625 7.7125C6.67083 7.52083 6.575 7.28333 6.575 7C6.575 6.71667 6.67083 6.47917 6.8625 6.2875C7.05417 6.09583 7.29167 6 7.575 6H17.575C17.8583 6 18.0958 6.09583 18.2875 6.2875C18.4792 6.47917 18.575 6.71667 18.575 7V17C18.575 17.2833 18.4792 17.5208 18.2875 17.7125C18.0958 17.9042 17.8583 18 17.575 18C17.2917 18 17.0542 17.9042 16.8625 17.7125C16.6708 17.5208 16.575 17.2833 16.575 17V9.4Z" fill="white" />
+                                            </svg>
+                                        </a>
+                                        <a href="#" class="block w-full md:grow md:w-5/12 bg-black text-poppins text-center py-2.5 px-5 text-base 2xl:text-lg font-medium text-white rounded-full tracking-tight">Schedule discover</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ---------------TRAVEL PACKAGES SECTION END--------------- -->
+                <!-- ---------------TESTIMONIAL SECTION START--------------- -->
+                <section class="bg-zinc-100 px-6 lg:px-16 2xl:px-20 py-12 sm:py-16 lg:py-20 2xl:py-24">
+                    <div class="">
+                        <span class="block font-medium text-xl leading-normal uppercase text-[#0F0F0F] text-center text-poppins mb-2.5">//TESTIMONIAL</span>
+                        <!-- <h2 class="reveal-text text-5xl 2xl:text-6xl leading-tight font-medium text-space text-center mb-12 max-w-[1200px] 2xl:max-w-[1400px] mx-auto transition-all duration-300 ease-linear">I've been on countless trips, but this one was different. Everything was perfectly organized, and the local insights made it truly unique. Can't wait for my next adventure!</h2> -->
+                        <div id="main-slider" class="splide" aria-label="Main Slider">
+                            <div class="splide__track">
+                                <ul class="splide__list">
+                                    <li class="splide__slide">
+                                        <h2 class="reveal-text text-2xl sm:text-3xl md:text-4xl 2xl:text-6xl leading-tight font-medium text-space text-center mb-12 max-w-4xl 2xl:max-w-[1400px] mx-auto transition-all duration-300 ease-linear">I've been on countless trips, but this one was different. Everything was perfectly organized, and the local insights made it truly unique. Can't wait for my next adventure!</h2>
+                                    </li>
+                                    <li class="splide__slide">
+                                        <h2 class="reveal-text text-2xl sm:text-3xl md:text-4xl 2xl:text-6xl leading-tight font-medium text-space text-center mb-12 max-w-4xl 2xl:max-w-[1400px] mx-auto transition-all duration-300 ease-linear">I've been on countless trips, but this one was different. Everything was perfectly organized, and the local insights made it truly unique. Can't wait for my next adventure!</h2>
+                                    </li>
+                                    <li class="splide__slide">
+                                        <h2 class="reveal-text text-2xl sm:text-3xl md:text-4xl 2xl:text-6xl leading-tight font-medium text-space text-center mb-12 max-w-4xl 2xl:max-w-[1400px] mx-auto transition-all duration-300 ease-linear">I've been on countless trips, but this one was different. Everything was perfectly organized, and the local insights made it truly unique. Can't wait for my next adventure!</h2>
+                                    </li>
+                                    <li class="splide__slide">
+                                        <h2 class="reveal-text text-2xl sm:text-3xl md:text-4xl 2xl:text-6xl leading-tight font-medium text-space text-center mb-12 max-w-4xl 2xl:max-w-[1400px] mx-auto transition-all duration-300 ease-linear">I've been on countless trips, but this one was different. Everything was perfectly organized, and the local insights made it truly unique. Can't wait for my next adventure!</h2>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div id="thumbnail-slider" class="splide mt-4 max-w-lg w-full mx-auto" aria-label="Thumbnail Slider">
+                            <div class="splide__track">
+                                <ul class="splide__list">
+                                    <li class="splide__slide !border-0 outline-none [.is-active>img]:!size-80">
+                                        <img src="https://picsum.photos/id/1015/150/80" alt="James Carter" class="block mx-auto size-24 lg:size-32 2xl:size-40 object-cover rounded-2xl mb-2" />
+                                        <h3 class="text-center text-lg text-black font-medium text-space">James Carter</h3>
+                                        <p class="text-center text-sm font-normal text-black/75 text-poppins">The Adventure Junkie</p>
+                                    </li>
+                                    <li class="splide__slide !border-0 outline-none [.is-active>img]:!size-80">
+                                        <img src="https://picsum.photos/id/1016/150/80" alt="James Carter" class="block mx-auto size-24 lg:size-32 2xl:size-40 object-cover rounded-2xl mb-2" />
+                                        <h3 class="text-center text-lg text-black font-medium text-space">James Carter</h3>
+                                        <p class="text-center text-sm font-normal text-black/75 text-poppins">The Adventure Junkie</p>
+                                    </li>
+                                    <li class="splide__slide !border-0 outline-none [.is-active>img]:!size-80">
+                                        <img src="https://picsum.photos/id/1018/150/80" alt="James Carter" class="block mx-auto size-24 lg:size-32 2xl:size-40 object-cover rounded-2xl mb-2" />
+                                        <h3 class="text-center text-lg text-black font-medium text-space">James Carter</h3>
+                                        <p class="text-center text-sm font-normal text-black/75 text-poppins">The Adventure Junkie</p>
+                                    </li>
+                                    <li class="splide__slide !border-0 outline-none [.is-active>img]:!size-80">
+                                        <img src="https://picsum.photos/id/1020/150/80" alt="James Carter" class="block mx-auto size-24 lg:size-32 2xl:size-40 object-cover rounded-2xl mb-2" />
+                                        <h3 class="text-center text-lg text-black font-medium text-space">James Carter</h3>
+                                        <p class="text-center text-sm font-normal text-black/75 text-poppins">The Adventure Junkie</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ---------------TESTIMONIAL SECTION END--------------- -->
+
+            </main>
+            <!-- -------------------------MAIN END------------------------- -->
+        </div>
+    </div>
+    <!-- -------------------------SITE FOOTER START------------------------- -->
+    <footer class="pt-12 sm:pt-16 bg-zinc-950 w-full">
+        <div class="flex flex-wrap justify-between gap-6 lg:gap-10 2xl:gap-16 px-6 lg:px-10 mb-5">
+            <div class="grid sm:grid-cols-3 gap-6 lg:gap-10 2xl:gap-20 w-full lg:w-fit">
+                <ul class="flex flex-col gap-1.5 lg:gap-3.5">
+                    <li>
+                        <h3 class="text-white uppercase font-bold text-lg 2xl:text-xl text-poppins">lets talk</h3>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white/60 hover:text-white text-sm 2xl:text-base font-medium text-poppins transition-all duration-300 ease-linear">(814) 413-9191</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white/60 hover:text-white text-sm 2xl:text-base font-medium text-poppins transition-all duration-300 ease-linear">Hello@Travelism.com</a>
+                    </li>
+                </ul>
+                <ul class="flex flex-col gap-1.5 lg:gap-3.5">
+                    <li>
+                        <a href="#" class="text-white hover:text-[#ED1B24] font-medium text-poppins text-sm md:text-base 2xl:text-lg leading-normal lg:leading-normal transition-all duration-300 ease-linear">About</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white hover:text-[#ED1B24] font-medium text-poppins text-sm md:text-base 2xl:text-lg leading-normal lg:leading-normal transition-all duration-300 ease-linear">Contact Us</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white hover:text-[#ED1B24] font-medium text-poppins text-sm md:text-base 2xl:text-lg leading-normal lg:leading-normal transition-all duration-300 ease-linear">FAQ</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white hover:text-[#ED1B24] font-medium text-poppins text-sm md:text-base 2xl:text-lg leading-normal lg:leading-normal transition-all duration-300 ease-linear">Pricing</a>
+                    </li>
+                </ul>
+                <ul class="flex flex-col gap-1.5 lg:gap-3.5">
+                    <li>
+                        <a href="#" class="text-white hover:text-[#ED1B24] font-medium text-poppins text-sm md:text-base 2xl:text-lg leading-normal lg:leading-normal transition-all duration-300 ease-linear">Help Center</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white hover:text-[#ED1B24] font-medium text-poppins text-sm md:text-base 2xl:text-lg leading-normal lg:leading-normal transition-all duration-300 ease-linear">System Status</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white hover:text-[#ED1B24] font-medium text-poppins text-sm md:text-base 2xl:text-lg leading-normal lg:leading-normal transition-all duration-300 ease-linear">Community</a>
+                    </li>
+                    <li>
+                        <a href="#" class="text-white hover:text-[#ED1B24] font-medium text-poppins text-sm md:text-base 2xl:text-lg leading-normal lg:leading-normal transition-all duration-300 ease-linear">Sitemap</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="w-1/3 grow">
+                <h2 class="font-bold text-poppins text-5xl md:text-6xl 2xl:text-9xl text-white mb-4 lg:mb-10 2xl:mb-14">Get In <span class="inline bg-linear-to-r from-[#ED1B24] to-[#8B1015] bg-clip-text text-transparent">Touch</span></h2>
+                <div class="flex flex-col gap-6 lg:gap-8">
+                    <form action="" class="flex flex-wrap gap-2.5 items-end">
+                        <input type="text" class="text-white text-poppins w-2/4 grow placeholder:text-white/60 border-b border-solid border-white/70 py-2 2xl:py-5 px-3 2xl:px-4 outline-none" placeholder="Enter your email address" />
+                        <button class="cursor-pointer h-10 md:h-12 block w-fit bg-white text-space text-center py-2.5 px-5 md:px-6 xl:px-8 text-base 2xl:text-lg leading-none font-medium text-black rounded-full">Subscribe</button>
+                    </form>
+                    <p class="text-space text-sm sm:text-base lg:text-lg 2xl:text-2xl leading-normal font-medium text-white/75">Undo Content Line Pencil Link Variant Pencil Figma. Scrolling Blur Blur Thumbnail Arrow Prototype Blur Follower Editor. Mask Auto Scrolling Mask Stroke Background Align Rotate.</p>
+                </div>
+            </div>
+        </div>
+        <h3 class="font-bold text-center  text-7xl md:text-9xl lg:text-[180px] xl:text-[230px] 2xl:text-[300px] leading-none text-poppins tracking-wide 2xl:tracking-widest bg-linear-to-t from-black to-white bg-clip-text text-transparent">Travelism</h3>
+        <div class="py-5 px-6 lg:px-10 flex flex-wrap items-center justify-between border-t border-solid border-white/25">
+            <ul class="w-full sm:w-fit flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-2">
+                <li class="leading-none">
+                    <a href="#" class="size-10 2xl:size-12 p-3 text-white bg-white/5 rounded-full flex items-center justify-center hover:text-black hover:bg-white transition-all duration-300 ease-linear">
+                        <svg width="11" height="24" viewBox="0 0 11 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-full block">
+                            <path d="M11 7.77131H7.25379V5.2804C7.25379 4.34494 7.86533 4.12685 8.29606 4.12685C8.72581 4.12685 10.9397 4.12685 10.9397 4.12685V0.0144069L7.29887 0C3.25717 0 2.3374 3.06719 2.3374 5.03001V7.77131H0V12.0089H2.3374C2.3374 17.4473 2.3374 24 2.3374 24H7.25379C7.25379 24 7.25379 17.3827 7.25379 12.0089H10.5712L11 7.77131Z" fill="currentColor" />
+                        </svg>
+                    </a>
+                </li>
+                <li class="leading-none">
+                    <a href="#" class="size-10 2xl:size-12 p-3 text-white bg-white/5 rounded-full flex items-center justify-center hover:text-black hover:bg-white transition-all duration-300 ease-linear">
+                        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-full block">
+                            <path d="M13.0955 9.31648L21.2864 0H19.3456L12.2303 8.08768L6.55141 0H0L8.58949 12.2311L0 22H1.94072L9.45009 13.4571L15.4486 22H22L13.0955 9.31648ZM10.4365 12.3385L9.5649 11.1198L2.64059 1.43161H5.62193L11.2117 9.25316L12.0797 10.4719L19.3447 20.6381H16.3634L10.4365 12.3385Z" fill="currentColor" />
+                        </svg>
+                    </a>
+                </li>
+                <li class="leading-none">
+                    <a href="#" class="size-10 2xl:size-12 p-3 text-white bg-white/5 rounded-full flex items-center justify-center hover:text-black hover:bg-white transition-all duration-300 ease-linear">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="size-full block">
+                            <path d="M12 2.16C15.2 2.16 15.58 2.16 16.85 2.23C17.6119 2.2416 18.3661 2.38365 19.08 2.65C19.5981 2.84505 20.0686 3.14845 20.4601 3.53991C20.8515 3.93138 21.1549 4.40189 21.35 4.92C21.6163 5.63389 21.7584 6.38813 21.77 7.15C21.83 8.42 21.84 8.8 21.84 12C21.84 15.2 21.84 15.58 21.77 16.85C21.7584 17.6119 21.6163 18.3661 21.35 19.08C21.1549 19.5981 20.8515 20.0686 20.4601 20.4601C20.0686 20.8515 19.5981 21.1549 19.08 21.35C18.3661 21.6163 17.6119 21.7584 16.85 21.77C15.58 21.83 15.2 21.84 12 21.84C8.8 21.84 8.42 21.84 7.15 21.77C6.38813 21.7584 5.63389 21.6163 4.92 21.35C4.40189 21.1549 3.93138 20.8515 3.53991 20.4601C3.14845 20.0686 2.84505 19.5981 2.65 19.08C2.38365 18.3661 2.2416 17.6119 2.23 16.85C2.17 15.58 2.16 15.2 2.16 12C2.16 8.8 2.16 8.42 2.23 7.15C2.2416 6.38813 2.38365 5.63389 2.65 4.92C2.84505 4.40189 3.14845 3.93138 3.53991 3.53991C3.93138 3.14845 4.40189 2.84505 4.92 2.65C5.63389 2.38365 6.38813 2.2416 7.15 2.23C8.42 2.17 8.8 2.16 12 2.16ZM12 0C8.74 0 8.33 -3.05474e-07 7.05 0.0699997C6.05524 0.0900521 5.07116 0.279428 4.14 0.63C3.34064 0.934688 2.61471 1.4049 2.0098 2.0098C1.4049 2.61471 0.934688 3.34064 0.63 4.14C0.279428 5.07116 0.0900521 6.05524 0.0699997 7.05C-3.05474e-07 8.33 0 8.74 0 12C0 15.26 -3.05474e-07 15.67 0.0699997 16.95C0.0900521 17.9448 0.279428 18.9288 0.63 19.86C0.934688 20.6594 1.4049 21.3853 2.0098 21.9902C2.61471 22.5951 3.34064 23.0653 4.14 23.37C5.07116 23.7206 6.05524 23.9099 7.05 23.93C8.33 24 8.74 24 12 24C15.26 24 15.67 24 16.95 23.93C17.9448 23.9099 18.9288 23.7206 19.86 23.37C20.6594 23.0653 21.3853 22.5951 21.9902 21.9902C22.5951 21.3853 23.0653 20.6594 23.37 19.86C23.715 18.9446 23.9043 17.9779 23.93 17C24 15.67 24 15.26 24 12C24 8.74 24 8.33 23.93 7.05C23.9099 6.05524 23.7206 5.07116 23.37 4.14C23.0653 3.34064 22.5951 2.61471 21.9902 2.0098C21.3853 1.4049 20.6594 0.934688 19.86 0.63C18.9446 0.284951 17.9779 0.0956653 17 0.0699997C15.67 -3.05474e-07 15.26 0 12 0ZM12 5.84C10.7817 5.84 9.5907 6.20128 8.57769 6.87815C7.56468 7.55502 6.77514 8.51708 6.3089 9.64267C5.84267 10.7683 5.72068 12.0068 5.95836 13.2018C6.19605 14.3967 6.78273 15.4943 7.64422 16.3558C8.50571 17.2173 9.60332 17.804 10.7982 18.0416C11.9932 18.2793 13.2317 18.1573 14.3573 17.6911C15.4829 17.2249 16.445 16.4353 17.1219 15.4223C17.7987 14.4093 18.16 13.2183 18.16 12C18.16 11.1911 18.0007 10.39 17.6911 9.64267C17.3815 8.8953 16.9278 8.21623 16.3558 7.64422C15.7838 7.07221 15.1047 6.61847 14.3573 6.3089C13.61 5.99933 12.8089 5.84 12 5.84ZM12 16C11.2089 16 10.4355 15.7654 9.77772 15.3259C9.11992 14.8864 8.60723 14.2616 8.30448 13.5307C8.00173 12.7998 7.92252 11.9956 8.07686 11.2196C8.2312 10.4437 8.61216 9.73098 9.17157 9.17157C9.73098 8.61216 10.4437 8.2312 11.2196 8.07686C11.9956 7.92252 12.7998 8.00173 13.5307 8.30448C14.2616 8.60723 14.8864 9.11992 15.3259 9.77772C15.7654 10.4355 16 11.2089 16 12C16 13.0609 15.5786 14.0783 14.8284 14.8284C14.0783 15.5786 13.0609 16 12 16ZM18.41 4.15C18.1252 4.15 17.8468 4.23445 17.61 4.39268C17.3732 4.55091 17.1886 4.77581 17.0796 5.03894C16.9706 5.30206 16.9421 5.5916 16.9977 5.87093C17.0532 6.15026 17.1904 6.40685 17.3918 6.60823C17.5932 6.80962 17.8497 6.94677 18.1291 7.00233C18.4084 7.05789 18.6979 7.02938 18.9611 6.92039C19.2242 6.8114 19.4491 6.62683 19.6073 6.39002C19.7655 6.15321 19.85 5.87481 19.85 5.59C19.85 5.20809 19.6983 4.84182 19.4282 4.57177C19.1582 4.30171 18.7919 4.15 18.41 4.15Z" fill="currentColor" />
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+            <p class="w-full sm:w-fit text-center text-white/60 text-sm lg:text-base 2xl:text-lg font-normal text-poppins">© 2025 All rights reserved</p>
+            <ul class="w-full sm:w-fit flex flex-wrap items-center justify-center lg:justify-start gap-3 lg:gap-6 2xl:gap-10">
+                <li>
+                    <a href="#" class="text-white/60 text-sm lg:text-base 2xl:text-lg font-normal text-white text-poppins hover:text-white transition-all duration-300 ease-linear">Privacy policy</a>
+                </li>
+                <li>
+                    <a href="#" class="text-white/60 text-sm lg:text-base 2xl:text-lg font-normal text-white text-poppins hover:text-white transition-all duration-300 ease-linear">Term of Use</a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+    <!-- -------------------------SITE FOOTER END------------------------- -->
+
+
+    <!-- GSAP core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    
+    <!-- GSAP ScrollTrigger plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@benjaminlooi/splittext@1.0.6/dist/splittext.min.js"></script>
+    
+    <!-- Lenis (optional, if you use smooth scroll) -->
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.23/bundled/lenis.min.js"></script>
+
+    <!-- ------Splide Slider JS------ -->
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide/dist/js/splide.min.js"></script>
+
+    <!-- -----GSAP SMOOTH SCROLL INITIALIZE JS------ -->
+    <script src="assets/js/custom-script.js" defer></script>
+
+
+</body>
+
+</html>

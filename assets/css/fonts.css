@@ -1,0 +1,182 @@
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-MediumItalic.eot');
+    src: url('../fonts/BwGradualDEMO-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-MediumItalic.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-MediumItalic.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-MediumItalic.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-MediumItalic.svg#BwGradualDEMO-MediumItalic') format('svg');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-Medium.eot');
+    src: url('../fonts/BwGradualDEMO-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-Medium.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-Medium.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-Medium.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-Medium.svg#BwGradualDEMO-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-Regular.eot');
+    src: url('../fonts/BwGradualDEMO-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-Regular.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-Regular.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-Regular.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-Regular.svg#BwGradualDEMO-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-Thin.eot');
+    src: url('../fonts/BwGradualDEMO-Thin.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-Thin.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-Thin.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-Thin.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-Thin.svg#BwGradualDEMO-Thin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-ThinItalic.eot');
+    src: url('../fonts/BwGradualDEMO-ThinItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-ThinItalic.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-ThinItalic.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-ThinItalic.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-ThinItalic.svg#BwGradualDEMO-ThinItalic') format('svg');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-RegularItalic.eot');
+    src: url('../fonts/BwGradualDEMO-RegularItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-RegularItalic.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-RegularItalic.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-RegularItalic.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-RegularItalic.svg#BwGradualDEMO-RegularItalic') format('svg');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-BlackItalic.eot');
+    src: url('../fonts/BwGradualDEMO-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-BlackItalic.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-BlackItalic.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-BlackItalic.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-BlackItalic.svg#BwGradualDEMO-BlackItalic') format('svg');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-Black.eot');
+    src: url('../fonts/BwGradualDEMO-Black.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-Black.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-Black.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-Black.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-Black.svg#BwGradualDEMO-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-BoldItalic.eot');
+    src: url('../fonts/BwGradualDEMO-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-BoldItalic.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-BoldItalic.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-BoldItalic.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-BoldItalic.svg#BwGradualDEMO-BoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-ExtraBold.eot');
+    src: url('../fonts/BwGradualDEMO-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-ExtraBold.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-ExtraBold.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-ExtraBold.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-ExtraBold.svg#BwGradualDEMO-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-Bold.eot');
+    src: url('../fonts/BwGradualDEMO-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-Bold.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-Bold.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-Bold.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-Bold.svg#BwGradualDEMO-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO ExBold';
+    src: url('../fonts/BwGradualDEMO-ExtraBoldItalic.eot');
+    src: url('../fonts/BwGradualDEMO-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-ExtraBoldItalic.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-ExtraBoldItalic.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-ExtraBoldItalic.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-ExtraBoldItalic.svg#BwGradualDEMO-ExtraBoldItalic') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-LightItalic.eot');
+    src: url('../fonts/BwGradualDEMO-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-LightItalic.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-LightItalic.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-LightItalic.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-LightItalic.svg#BwGradualDEMO-LightItalic') format('svg');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bw Gradual DEMO';
+    src: url('../fonts/BwGradualDEMO-Light.eot');
+    src: url('../fonts/BwGradualDEMO-Light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/BwGradualDEMO-Light.woff2') format('woff2'),
+        url('../fonts/BwGradualDEMO-Light.woff') format('woff'),
+        url('../fonts/BwGradualDEMO-Light.ttf') format('truetype'),
+        url('../fonts/BwGradualDEMO-Light.svg#BwGradualDEMO-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
