@@ -114,8 +114,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.inOut" } });
 
-    tl.to(topImg, { y: "-100%", duration: 0.5 }, 0)
-      .to(bottomImg, { y: "0%", duration: 0.5 }, "-=0.35");
+    tl.to(topImg, { y: "-100%", duration: 0.5 }, 0).to(bottomImg, { y: "0%", duration: 0.5 }, "-=0.35");
 
     item.addEventListener("mouseenter", () => tl.play());
     item.addEventListener("mouseleave", () => tl.reverse());
